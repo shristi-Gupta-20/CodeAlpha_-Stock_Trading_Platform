@@ -1,0 +1,1 @@
+# CodeAlpha_-Stock_Trading_Platform
